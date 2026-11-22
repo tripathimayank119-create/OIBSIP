@@ -1,0 +1,13 @@
+Excited to share my complete Iris Flower Classification project from the Oasis Infobyte Data Science internship! 🌺
+
+This project involved training machine learning classification models to identify iris flower species (Setosa, Versicolor, Virginica) from physical measurements sepal length, sepal width, petal length, and petal width. Using Python and scikit-learn, I built an end-to-end data science workflow including EDA, data visualisation, feature selection, train/test splitting, and model training & evaluation.
+
+Key findings: After comparing four classifiers - Logistic Regression, K-Nearest Neighbours, Decision Tree, and Random Forest - K-Nearest Neighbours emerged as the best performer with perfect 1.0 accuracy on the test set. Petal measurements (length and width) proved to be the most discriminative features, with Setosa clearly separated from the other two classes.
+
+The project utilized a balanced dataset of 150 samples (50 per class), 80/20 train/test split with random_state=42, and evaluated models using accuracy, confusion matrices, and classification reports. 5-fold cross-validation confirmed the stability of the selected model.
+
+Would love to connect with fellow data science enthusiasts! Let's discuss ML approaches, dataset strategies, or anything AI-related.
+
+#oasisinfobyte #datascience #machinelearning #python #internship
+
+GitHub: https://github.com/your-username/OIBSIP
