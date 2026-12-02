@@ -1,0 +1,48 @@
+IRIS FLOWER CLASSIFICATION - DEMO VIDEO SCRIPT
+
+=== TITLE CARD (2 seconds) ===
+[Static title card appears]
+Full Name
+Track: Data Science
+Task Title: Iris Flower Classification
+
+=== SECTION 1: DATA LOADING ===
+[Camera shows notebook interface]
+"Let's start by loading the Iris dataset directly from scikit-learn - no external downloads needed."
+"We convert the dataset into a pandas DataFrame and add a readable 'species' column mapping the target indices to species names: setosa, versicolor, and virginica."
+"The dataset contains 150 samples across 3 classes, with 4 continuous features measured in centimeters."
+
+=== SECTION 2: EXPLORATORY DATA ANALYSIS ===
+"Moving into exploratory data analysis."
+"We check the dataset shape - 150 rows and 5 columns."
+"We verify data types - all features are float64, and the species column is object type."
+"No missing values are present in this clean dataset."
+"The describe() function shows central tendency and dispersion statistics for all features."
+"The class distribution is perfectly balanced - 50 samples per class, which is ideal for training."
+
+=== SECTION 3: VISUALISATIONS ===
+"Now let's look at the visualisations."
+"We generate a pairplot showing all four features colored by species. Key observation: Setosa flowers are clearly separated, especially in petal measurements, while Versicolor and Virginica show overlap in sepal features but distinction in petal dimensions."
+"Box plots for each feature by species confirm that petal length and petal width offer the best separation between all three classes."
+"The correlation heatmap reveals that petal length and petal width are highly correlated at approximately 0.96, confirming they carry similar information."
+"Feature selection discussion: petal measurements are the most discriminative, supported by both box plot separation and Random Forest feature importances."
+
+=== SECTION 4: MODEL TRAINING AND EVALUATION ===
+"We split the data into 80/20 training/test sets with random_state=42 and stratify=y to maintain class balance - 120 training samples and 30 test samples."
+"We train four classifiers: Logistic Regression, K-Nearest Neighbours (k=5), Decision Tree, and Random Forest."
+"Each model is evaluated using accuracy score, confusion matrix plotted as a seaborn heatmap, and a classification report showing precision, recall, and F1-score."
+"The model comparison bar chart shows K-Nearest Neighbours achieving the highest accuracy at 1.0, followed by Logistic Regression at 0.9667, Decision Tree at 0.9333, and Random Forest at 0.9000."
+
+=== SECTION 5: BEST MODEL DECLARATION ===
+"Based on the evaluation, K-Nearest Neighbours is declared the best-performing model. It achieves perfect accuracy of 1.0 on the test set with perfect precision, recall, and F1-score across all three classes."
+"We also perform 5-fold cross-validation to support this choice. The cross-validation mean accuracy is very high with low standard deviation, confirming the model's stability and generalizability."
+"Justification: KNN achieves perfect accuracy on this dataset, it's simple to implement (instance-based learning with no training phase), and with k=5 and the balanced dataset, overfitting is well-controlled."
+
+=== SECTION 6: PREDICTION DEMO ===
+"Let's run a prediction demo using the best model - K-Nearest Neighbours."
+"We predict the species for a sample input: [5.1, 3.5, 1.4, 0.2] - this is the classic Iris Setosa sample."
+"The model correctly predicts Setosa with 100% confidence."
+"We also show the probability distribution across all three classes for this sample."
+
+=== END CARD ===
+[Video ends]
