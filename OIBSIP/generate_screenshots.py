@@ -61,7 +61,7 @@ for name, model in models.items():
 results_df = pd.DataFrame(results).sort_values('accuracy', ascending=False)
 
 plt.figure(figsize=(10, 6))
-sns.barplot(x='model', y='accuracy', data=results_df, palette='viridis')
+sns.barplot(x='model', y='accuracy', data=results_df, palette='viridis', hue='model', legend=False)
 plt.title('Model Comparison: Accuracy')
 plt.ylim(0, 1)
 plt.savefig('screenshots/model_comparison.png', bbox_inches='tight')
