@@ -77,7 +77,7 @@ DataScience-Task2-UnemploymentAnalysis/
 
 ## Author
 
-**Full Name**  
+Mayank Tripathi  
 Track: Data Science  
 Internship: Oasis Infobyte
 
